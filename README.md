@@ -2,7 +2,7 @@
 
 ## Upstream URL
 
-https://github.com/apple-oss-distributions/bind9/tree/bind9-57.5
+https://github.com/apple-oss-distributions/bind9/tree/bind9-65
 
 ## Updating Source
 
