@@ -93,7 +93,7 @@
 /*
  * The printf format string modifier to use with lwres_uint64_t values.
  */
-#define LWRES_PLATFORM_QUADFORMAT "l"
+#define LWRES_PLATFORM_QUADFORMAT "ll"
 
 /*! \brief
  * Define if this system needs strtoul.
