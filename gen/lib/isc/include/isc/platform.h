@@ -182,7 +182,7 @@
 /*! \brief
  * The printf format string modifier to use with isc_uint64_t values.
  */
-#define ISC_PLATFORM_QUADFORMAT "l"
+#define ISC_PLATFORM_QUADFORMAT "ll"
 
 /***
  *** String functions.
